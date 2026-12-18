@@ -248,15 +248,16 @@ body {
   margin: 0;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-weight: 300;
-  font-size: 25px;
-  line-height: 1.17;
+  font-size: 27px;
+  line-height: 1.3;
   letter-spacing: -0.026em;
   color: var(--ink);
   text-wrap: balance;
 }
 .headline-em {
   font-family: "Instrument Serif", Georgia, serif;
-  font-size: calc(1em + 1px);
+  font-size: 31px;
+  line-height: 1;
   font-style: italic;
   font-weight: 400;
   -webkit-text-stroke: 0.2px currentColor;
@@ -550,8 +551,7 @@ body {
   .hero { flex: none; align-items: flex-start; min-height: 0; padding: clamp(304px, 43svh, 360px) 0 0; }
   .hero-col { max-width: 100%; }
   .eyebrow { margin-bottom: 12px; }
-  .headline br { display: none; }
-  .headline { max-width: 100%; font-size: 25px; line-height: 1.17; letter-spacing: -0.026em; text-wrap: balance; }
+  .headline { max-width: 100%; font-size: 27px; line-height: 1.3; letter-spacing: -0.026em; text-wrap: balance; }
   .tech-rail { margin-top: 25px; max-width: 100%; }
   .rail-row { flex-direction: column; border-top-color: var(--line); }
   .rail-cell,
@@ -589,7 +589,7 @@ body {
   .content { padding: 16px 16px 22px; }
   .field-object { top: 60px; left: 12px; right: 12px; height: clamp(252px, 35svh, 292px); }
   .hero { padding-top: clamp(292px, 43svh, 326px); }
-  .headline { font-size: 25px; }
+  .headline { font-size: 27px; line-height: 1.3; }
   .footer-legal { font-size: 8px; letter-spacing: 0.012em; }
 }
 
