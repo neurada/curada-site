@@ -1,8 +1,13 @@
 # Cloudflare does not support domain-level redirects in _redirects.
 # Configure www.curada.bio -> curada.bio as a Cloudflare Redirect Rule.
-/library /filings 301
-/library/ /filings/ 301
-/library/files/* /filings/files/:splat 301
-/papers /filings 301
-/papers/ /filings/ 301
-/papers/files/* /filings/files/:splat 301
+/filings /materials 301
+/filings/ /materials 301
+/filings/files/* /materials/files/:splat 301
+/library /materials 301
+/library/ /materials 301
+/library/files/* /materials/files/:splat 301
+/papers /materials 301
+/papers/ /materials 301
+/papers/files/* /materials/files/:splat 301
+/filings.html /materials 301
+/filings/index.html /materials 301
